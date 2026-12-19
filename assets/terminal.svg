@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="300" viewBox="0 0 920 300" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15">
+  <rect width="920" height="300" rx="14" fill="#0d1117"/>
+  <rect width="920" height="44" rx="14" fill="#161b22"/>
+  <circle cx="28" cy="22" r="7" fill="#ff5f57"/><circle cx="52" cy="22" r="7" fill="#febc2e"/><circle cx="76" cy="22" r="7" fill="#28c840"/>
+  <text x="460" y="28" fill="#8b949e" text-anchor="middle" font-size="13">ai-network-ids — sudo python3 ids_engine.py</text>
+  <text x="28" y="92" fill="#e6edf3">$ sudo python3 ids_engine.py</text><text x="28" y="116" fill="#8b949e">[AI-IDS] Training ML model on baseline network telemetry...</text><text x="28" y="140" fill="#3fb950">[AI-IDS] Model training complete. Listening for live traffic...</text><text x="28" y="164" fill="#e6edf3"></text><text x="28" y="188" fill="#f85149">[ALERT] Anomalous packet detected!</text><text x="28" y="212" fill="#ffa657">        192.168.1.45 -&gt; 185.220.101.7 | size=1480B proto=TCP ttl=12</text><text x="28" y="236" fill="#f85149">[ALERT] Anomalous packet detected!</text><text x="28" y="260" fill="#ffa657">        192.168.1.45 -&gt; 45.155.204.9  | size=64B   proto=UDP ttl=3</text><text x="28" y="284" fill="#58a6ff">[AI-IDS] 1,204 packets analysed · 2 anomalies flagged</text>
+</svg>

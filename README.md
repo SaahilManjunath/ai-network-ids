@@ -4,11 +4,24 @@ A lightweight, machine-learning-powered Intrusion Detection System (IDS) that mo
 
 Instead of signature-based detection, it uses an **Isolation Forest** model over packet telemetry — size, protocol, and TTL — to spot statistical outliers that don't match baseline traffic behaviour.
 
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Scapy](https://img.shields.io/badge/Scapy-packet%20capture-0e7490?style=for-the-badge) ![scikit-learn](https://img.shields.io/badge/scikit--learn-Isolation%20Forest-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
+
+![AI IDS terminal output](assets/terminal.svg)
+
 ## How it works
 
 ```
 Live traffic ──► Scapy sniffing ──► Feature extraction ──► Isolation Forest ──► Alert
                                       (size, protocol, TTL)   (trained on baseline)
+```
+
+```mermaid
+flowchart LR
+    A[Live network traffic] --> B[Scapy packet capture]
+    B --> C[Feature extraction<br/>size · protocol · TTL]
+    C --> D{Isolation Forest<br/>baseline model}
+    D -->|normal| E[Pass]
+    D -->|anomaly| F[Alert with src/dst IP]
 ```
 
 1. **Baseline training** — the model is fitted on synthetic normal-traffic telemetry (`[packet size, protocol, TTL]` samples) with `contamination=0.05`.
